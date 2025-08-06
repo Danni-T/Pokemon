@@ -1,0 +1,101 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: sans-serif;
+    color: #1d0202;
+}
+
+/* Estilo base do Parallax */
+.pokemon, .pokemon1, .pokemon2, .pokemon3, .pokemon4 {
+    position: relative;
+    height: 100%;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* Fundo de cada seção */
+.pokemon {
+    background-image: url("imagens/pokemon.jpg");
+}
+
+.pokemon1 {
+    background-image: url("imagens/mewtwo.jpg");
+}
+
+.pokemon2 {
+    background-image: url("imagens/charizard.jpg");
+}
+
+.pokemon3 {
+    background-image: url("imagens/rayquaza.jpg");
+}
+
+.pokemon4 {
+    background-image: url("imagens/lucario.jpg");
+}
+
+/* Texto centralizado */
+.caption {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 100%;
+    text-align: center;
+}
+
+.caption span.border {
+    background-color: yellow;
+    color: black;
+    padding: 20px;
+    font-size: 25px;
+    letter-spacing: 10px;
+}
+
+/* Seção de texto */
+.box1 {
+    background-color: rgb(255, 250, 202);
+    text-align: center;
+    padding: 50px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* ======== CARTAS POKÉMON ======== */
+.pokemon-card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    max-width: 300px;
+    margin: auto;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: fadeInUp 1s ease forwards;
+    opacity: 0;
+}
+
+.pokemon-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.pokemon-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(255,215,0,0.8);
+}
+
+/* Animação quando aparece */
+@keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(30px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Texto da descrição */
+.pokemon-card .desc {
+    font-size: 14px;
+    color: #555;
+    margin-top: 10px;
+}
